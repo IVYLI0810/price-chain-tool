@@ -29,7 +29,7 @@ st.set_page_config(
 )
 
 # ─────────────────────────────────────────────
-# 自定义样式（naver-price-tool 同款：薄荷绿 · 游戏像素 · 黑描边 · 硬阴影）
+# 自定义样式（内部工具风：白底 · 细边框 · 无动画；配色集中在 theme.py 的 :root）
 # ─────────────────────────────────────────────
 theme.inject()
 
@@ -511,7 +511,7 @@ if st.session_state.page == "home":
             <div class="homecard-marker"></div>
             <div class="hc-icon">📊</div>
             <div class="hc-title">大促历史数据查询</div>
-            <div class="hc-desc">4 期大促成交数据 · 品牌 / 商品 / 网红档案<br>定价前先查历史价，团购价有据可依</div>
+            <div class="hc-desc">4 期大促报名价 + 到手价 · SKU批量查价 / 商品档案<br>定价前先查历史价，团购价有据可依</div>
             <div class="hc-enter">进入 →</div>
             """,
             unsafe_allow_html=True,
@@ -526,7 +526,7 @@ if st.session_state.page == "history":
     _back_home("btn_back_from_history")
     _title_bar("🗂️", "DATA", "历史数据查询")
     st.markdown(
-        '<p class="subtitle">4 期大促数据 · 品牌 / 商品 / 网红 / 期次 · 定价的历史依据</p>',
+        '<p class="subtitle">4 期大促报名价 + 到手价 · SKU批量查价 / 总览 / 商品档案 · 定价的历史依据</p>',
         unsafe_allow_html=True,
     )
     import history_hub
