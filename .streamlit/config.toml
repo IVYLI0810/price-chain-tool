@@ -1,13 +1,12 @@
-# 主题与 naver-price-tool 保持一致（薄荷绿 · 游戏像素风）
+# 内部工具风配色，与 theme.py 里的 :root 变量保持一致（改色要两处一起改）
 [theme]
-primaryColor = "#2fbf7f"
-# backgroundColor 用薄荷绿：让图表按浅色主题渲染（深色坐标轴文字）；
-# 页面实际棋盘格底色由 app.py 的 CSS 控制（#9defc4）。
-backgroundColor = "#9defc4"
-secondaryBackgroundColor = "#d8fbe9"
-textColor = "#1c1c1e"
+primaryColor = "#12996b"
+backgroundColor = "#f6f7f9"
+secondaryBackgroundColor = "#f2f4f7"
+textColor = "#1f2328"
 font = "sans serif"
-chartCategoricalColors = ["#2fbf7f", "#ffd93d", "#14724a", "#1c1c1e", "#7aa88f"]
+# 不再用亮黄/纯黑做图表色：白底上这两种要么刺眼要么像标题，改成低饱和的蓝/琥珀/灰
+chartCategoricalColors = ["#12996b", "#3b82f6", "#f59e0b", "#94a3b8", "#0f766e"]
 
 [server]
 # 行业表/生态表常内嵌比价截图，单文件可达 200MB+，放宽上传上限
