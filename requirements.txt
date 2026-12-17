@@ -1,6 +1,10 @@
-streamlit
-pandas
-numpy
-openpyxl
-requests
-rapidfuzz
+# 版本锁死 = 本地实测通过的组合。不锁的话 Community Cloud 会装最新版：
+# pandas 3.x 与 2.x 不兼容；streamlit 已宣布移除 use_container_width，
+# 而 app.py / history_hub.py 还在用 13 处。任一项漂移都可能让线上直接崩。
+# 升级前先本地跑一遍回归再说。
+streamlit==1.60.0
+pandas==3.0.3
+numpy==2.4.6
+openpyxl==3.1.5
+requests==2.34.2
+rapidfuzz==3.14.5
